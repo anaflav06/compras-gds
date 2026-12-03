@@ -6333,12 +6333,12 @@
       "forma_pagamento": "2260",
       "parcelamento": 1,
       "total": 97.94,
-      "houve_devolucao": false,
-      "valor_devolucao": 0.0,
-      "status_devolucao": "",
+      "houve_devolucao": true,
+      "valor_devolucao": 97.94,
+      "status_devolucao": "Reembolso confirmado",
       "observacao": "",
       "criado_em": "2026-12-01T20:12:09",
-      "atualizado_em": "2026-12-01T20:12:09",
+      "atualizado_em": "2026-12-03T15:42:14",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     }
@@ -6362,7 +6362,7 @@
     "versao": 1,
     "seed_julho_2026": true,
     "seed_agosto_2026": true,
-    "ultima_carga_inicial_em": "2026-12-01T20:06:41",
+    "ultima_carga_inicial_em": "2026-12-03T15:37:29",
     "ultima_carga_inicial_adicionados": 0
   }
 }
