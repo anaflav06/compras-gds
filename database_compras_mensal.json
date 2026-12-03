@@ -6322,27 +6322,6 @@
       "usuario_atualizacao": "julia"
     },
     {
-      "id": "CMP-20261203155512435603",
-      "site": "MERCADO LIVRE",
-      "centro_custo": "CPQ08",
-      "data_compra": "2026-12-23",
-      "numero_nf": "000.016.283",
-      "status_nf": "Recebida",
-      "motivo_nf": "",
-      "item": "KIT 3 VASSOURAS MULTIUSO",
-      "forma_pagamento": "2260",
-      "parcelamento": 1,
-      "total": 29.9,
-      "houve_devolucao": false,
-      "valor_devolucao": 0.0,
-      "status_devolucao": "",
-      "observacao": "",
-      "criado_em": "2026-12-03T15:55:12",
-      "atualizado_em": "2026-12-03T15:55:12",
-      "usuario_criacao": "julia",
-      "usuario_atualizacao": "julia"
-    },
-    {
       "id": "CMP-20261203155906660680",
       "site": "MERCADO LIVRE",
       "centro_custo": "CDSP2",
