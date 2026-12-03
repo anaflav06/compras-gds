@@ -6136,7 +6136,7 @@
       "id": "CMP-20261125195035931607",
       "site": "MERCADO LIVRE",
       "centro_custo": "CPQ08",
-      "data_compra": "2026-11-19",
+      "data_compra": "2026-11-18",
       "numero_nf": "000.526.831",
       "status_nf": "Recebida",
       "motivo_nf": "",
@@ -6149,7 +6149,7 @@
       "status_devolucao": "",
       "observacao": "",
       "criado_em": "2026-11-25T19:50:35",
-      "atualizado_em": "2026-11-25T19:50:35",
+      "atualizado_em": "2026-12-03T15:47:40",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     },
