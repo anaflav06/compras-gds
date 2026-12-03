@@ -6283,7 +6283,7 @@
       "id": "CMP-20261201201051063495",
       "site": "MERCADO LIVRE",
       "centro_custo": "CDSP2",
-      "data_compra": "2026-11-27",
+      "data_compra": "2026-11-23",
       "numero_nf": "000.127.690",
       "status_nf": "Recebida",
       "motivo_nf": "",
@@ -6296,7 +6296,7 @@
       "status_devolucao": "",
       "observacao": "",
       "criado_em": "2026-12-01T20:10:51",
-      "atualizado_em": "2026-12-01T20:10:51",
+      "atualizado_em": "2026-12-03T15:56:04",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     },
