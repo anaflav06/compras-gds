@@ -6509,6 +6509,27 @@
       "atualizado_em": "2026-12-04T19:29:50",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261204193629322727",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "CPQ08",
+      "data_compra": "2026-11-13",
+      "numero_nf": "000.001.273",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "KIT 10 GARRAFAS SQUEEZE",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 78.9,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-04T19:36:29",
+      "atualizado_em": "2026-12-04T19:36:29",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
