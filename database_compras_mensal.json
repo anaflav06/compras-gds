@@ -6530,6 +6530,27 @@
       "atualizado_em": "2026-12-04T19:36:29",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261204204114269735",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "CPQ08",
+      "data_compra": "2026-11-06",
+      "numero_nf": "170.212.584",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "VENTILADOR DE MESA TURBO",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 156.58,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-04T20:41:14",
+      "atualizado_em": "2026-12-04T20:41:14",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
