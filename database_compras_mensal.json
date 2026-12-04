@@ -6488,6 +6488,27 @@
       "atualizado_em": "2026-12-04T18:35:47",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261204192950068969",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "CDSP2",
+      "data_compra": "2026-11-05",
+      "numero_nf": "000.008.399",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "FONE DE OUVIDO HEADPHONE COM FIO",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 22.9,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-04T19:29:50",
+      "atualizado_em": "2026-12-04T19:29:50",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
@@ -6509,7 +6530,7 @@
     "versao": 1,
     "seed_julho_2026": true,
     "seed_agosto_2026": true,
-    "ultima_carga_inicial_em": "2026-12-04T18:28:30",
+    "ultima_carga_inicial_em": "2026-12-04T19:24:17",
     "ultima_carga_inicial_adicionados": 0
   }
 }
