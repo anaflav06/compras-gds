@@ -6541,14 +6541,14 @@
       "motivo_nf": "",
       "item": "VENTILADOR DE MESA TURBO",
       "forma_pagamento": "2260",
-      "parcelamento": 1,
+      "parcelamento": 4,
       "total": 156.58,
       "houve_devolucao": false,
       "valor_devolucao": 0.0,
       "status_devolucao": "",
       "observacao": "",
       "criado_em": "2026-12-04T20:41:14",
-      "atualizado_em": "2026-12-04T20:41:14",
+      "atualizado_em": "2026-12-04T20:41:45",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     }
