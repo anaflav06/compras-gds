@@ -6656,6 +6656,27 @@
       "atualizado_em": "2026-12-10T14:19:16",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261210142201564598",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "SAO12",
+      "data_compra": "2026-12-09",
+      "numero_nf": "000.176.660",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "TAPETE CAPACHO 120X80 PERSONALIZADO LOGO",
+      "forma_pagamento": "2260",
+      "parcelamento": 4,
+      "total": 37.9,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-10T14:22:01",
+      "atualizado_em": "2026-12-10T14:22:01",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
