@@ -6599,19 +6599,19 @@
       "site": "MERCADO LIVRE",
       "centro_custo": "CDSP2",
       "data_compra": "2026-12-07",
-      "numero_nf": "",
-      "status_nf": "Pendente",
+      "numero_nf": "000.000.034",
+      "status_nf": "Recebida",
       "motivo_nf": "",
       "item": "DIFUSOR ELÉTRICO BOM AR",
       "forma_pagamento": "2260",
       "parcelamento": 1,
-      "total": 17.5,
+      "total": 35.0,
       "houve_devolucao": false,
       "valor_devolucao": 0.0,
       "status_devolucao": "",
       "observacao": "",
       "criado_em": "2026-12-10T14:15:45",
-      "atualizado_em": "2026-12-10T14:15:45",
+      "atualizado_em": "2026-12-11T20:41:34",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     },
@@ -6698,7 +6698,7 @@
     "versao": 1,
     "seed_julho_2026": true,
     "seed_agosto_2026": true,
-    "ultima_carga_inicial_em": "2026-12-10T14:03:53",
+    "ultima_carga_inicial_em": "2026-12-11T20:36:34",
     "ultima_carga_inicial_adicionados": 0
   }
 }
