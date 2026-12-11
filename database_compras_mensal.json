@@ -6677,6 +6677,27 @@
       "atualizado_em": "2026-12-10T14:22:01",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261211204804829060",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "CDSP2",
+      "data_compra": "2026-12-11",
+      "numero_nf": "",
+      "status_nf": "Pendente",
+      "motivo_nf": "",
+      "item": "CÁPSULA CAFÉ ESPRESSO",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 60.93,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-11T20:48:04",
+      "atualizado_em": "2026-12-11T20:48:04",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
