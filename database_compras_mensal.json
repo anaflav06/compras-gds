@@ -6740,6 +6740,27 @@
       "atualizado_em": "2026-12-17T18:42:41",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261217185421437995",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "CPQ08",
+      "data_compra": "2026-12-14",
+      "numero_nf": "001.370.118",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "12 PARES DE LUVA",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 36.89,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-17T18:54:21",
+      "atualizado_em": "2026-12-17T18:54:21",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
