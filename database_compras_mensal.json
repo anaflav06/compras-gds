@@ -6887,6 +6887,27 @@
       "atualizado_em": "2026-12-17T19:17:18",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261217191839382455",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "CDSP2",
+      "data_compra": "2026-12-16",
+      "numero_nf": "000.280.071",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "BERMUDA BRIM MASCULINA SARJA PLUS",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 64.0,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-17T19:18:39",
+      "atualizado_em": "2026-12-17T19:18:39",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
