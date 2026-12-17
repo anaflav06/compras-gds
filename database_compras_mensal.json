@@ -6908,6 +6908,27 @@
       "atualizado_em": "2026-12-17T19:18:39",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261217192023395529",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "CPQ08",
+      "data_compra": "2026-12-16",
+      "numero_nf": "000.014.528",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "PAR PALHETA PARABRISA",
+      "forma_pagamento": "2260",
+      "parcelamento": 2,
+      "total": 42.89,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-17T19:20:23",
+      "atualizado_em": "2026-12-17T19:20:23",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
