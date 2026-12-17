@@ -6851,7 +6851,7 @@
       "site": "MERCADO LIVRE",
       "centro_custo": "SAO12",
       "data_compra": "2026-12-16",
-      "numero_nf": "000.094.395",
+      "numero_nf": "000.094.396",
       "status_nf": "Recebida",
       "motivo_nf": "",
       "item": "PLACA MESA RADIONICA",
@@ -6863,7 +6863,7 @@
       "status_devolucao": "",
       "observacao": "",
       "criado_em": "2026-12-17T19:14:35",
-      "atualizado_em": "2026-12-17T19:14:35",
+      "atualizado_em": "2026-12-17T19:15:42",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     }
