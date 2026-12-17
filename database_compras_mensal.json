@@ -6786,7 +6786,7 @@
     {
       "id": "CMP-20261217190519712117",
       "site": "MERCADO LIVRE",
-      "centro_custo": "CDSP2",
+      "centro_custo": "CPQ08",
       "data_compra": "2026-12-14",
       "numero_nf": "006.401.682",
       "status_nf": "Recebida",
@@ -6800,7 +6800,7 @@
       "status_devolucao": "",
       "observacao": "",
       "criado_em": "2026-12-17T19:05:19",
-      "atualizado_em": "2026-12-17T19:05:19",
+      "atualizado_em": "2026-12-17T19:07:41",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     }
