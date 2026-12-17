@@ -6824,6 +6824,27 @@
       "atualizado_em": "2026-12-17T19:09:16",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261217191114090720",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "SAO12",
+      "data_compra": "2026-12-16",
+      "numero_nf": "000.094.395",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "PLACA MESA RADIONICA",
+      "forma_pagamento": "2260",
+      "parcelamento": 5,
+      "total": 166.33,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-17T19:11:14",
+      "atualizado_em": "2026-12-17T19:11:14",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
