@@ -6683,8 +6683,8 @@
       "site": "MERCADO LIVRE",
       "centro_custo": "CDSP2",
       "data_compra": "2026-12-11",
-      "numero_nf": "",
-      "status_nf": "Pendente",
+      "numero_nf": "001.205.044",
+      "status_nf": "Recebida",
       "motivo_nf": "",
       "item": "CÁPSULA CAFÉ ESPRESSO",
       "forma_pagamento": "2260",
@@ -6695,7 +6695,7 @@
       "status_devolucao": "",
       "observacao": "",
       "criado_em": "2026-12-11T20:48:04",
-      "atualizado_em": "2026-12-11T20:48:04",
+      "atualizado_em": "2026-12-17T18:33:33",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
     }
@@ -6719,7 +6719,7 @@
     "versao": 1,
     "seed_julho_2026": true,
     "seed_agosto_2026": true,
-    "ultima_carga_inicial_em": "2026-12-11T20:36:34",
+    "ultima_carga_inicial_em": "2026-12-17T18:27:41",
     "ultima_carga_inicial_adicionados": 0
   }
 }
