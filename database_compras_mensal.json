@@ -6971,6 +6971,27 @@
       "atualizado_em": "2026-12-28T19:51:59",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261228201102991842",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "SAO12",
+      "data_compra": "2026-12-21",
+      "numero_nf": "000.000.188",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "FITA DUPLA FACE 3M EXTREMA",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 32.92,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-28T20:11:02",
+      "atualizado_em": "2026-12-28T20:11:02",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
