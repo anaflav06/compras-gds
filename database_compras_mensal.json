@@ -7055,6 +7055,27 @@
       "atualizado_em": "2026-12-28T20:33:03",
       "usuario_criacao": "julia",
       "usuario_atualizacao": "julia"
+    },
+    {
+      "id": "CMP-20261228203417614249",
+      "site": "MERCADO LIVRE",
+      "centro_custo": "ASSISTÊNCIA",
+      "data_compra": "2026-12-22",
+      "numero_nf": "000.113.915",
+      "status_nf": "Recebida",
+      "motivo_nf": "",
+      "item": "TAMPA BICO PNEU VÁLVULA PARA PNEU",
+      "forma_pagamento": "2260",
+      "parcelamento": 1,
+      "total": 19.99,
+      "houve_devolucao": false,
+      "valor_devolucao": 0.0,
+      "status_devolucao": "",
+      "observacao": "",
+      "criado_em": "2026-12-28T20:34:17",
+      "atualizado_em": "2026-12-28T20:34:17",
+      "usuario_criacao": "julia",
+      "usuario_atualizacao": "julia"
     }
   ],
   "config": {
